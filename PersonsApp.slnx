@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/SQL/">
+    <File Path="create_db.sql" />
+    <File Path="persons.db" />
+  </Folder>
+  <Project Path="PersonsApp/PersonsApp.csproj" />
+</Solution>
